@@ -1,22 +1,22 @@
-🧠 **AI News (01/12/2026)**
+🧠 **AI News (02/12/2026)**
 
-**1. Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack - The New York Times**
+**1. Job hunting? Employers prefer critical-thinking skills to AI chops - NPR**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlNVajFaUU0zb29ZeVJISGg4UE1Ic0xFVFctRllSM1BIZW5MUWxpbFJaSHBpWmc4eGFUaUhOX3Q5ckFfUHVXeDBfUF9ycC1ya1NrS3ZCUEdLNzF4WmtDRHhXT1hKWnpUeVV3eWRxUENFM0JhQVAxTndyUjk5aEtvWHpheVFSSjNyRDJZZEh3?oc=5
+https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDZjb3pCSkU4NXZ0NlQ1bm5fVV90UWp1LTZkWlhPZlJicjhxNzgtemdzZEtHcjNUaHFHdEVnRWc1Szh6ZnpLS0VfcXpqVnAtMlhVcHlkblpGdU50TmE0MFJ6MXFteGd4YVNxU1NaNDlJazdDWVN0Sl9yVzBaMWg1dFBYWUc0UnVDQlZjUE9XUWdJWEJab3c?oc=5
 
-**2. Canadian government detects suspected AI-assisted cyberattack - NPR**
+**2. Institute unsure AI-assisted mathematician can claim $1m prize - BBC**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0ZNQnhLMXZIOFZJMjBzU1dMeGJRUG9hRWdmZm85aDdUazJMdV9oN09JUFRROGJGTnF5QWJpMkkxajBFVXJIc3ItYWZodDQ4bGNydlI1VEJtVXIzaktFRVpBQmxHdUV0bUhWS25ybTVfTXFKLWQwNkwzSW1rVUlFX3hjNmF2QmVVOGln?oc=5
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE92TWFMNlp4RzM3X1hoMzBXZENoeElJcFYzVmxTUzJLZ1luaF9xanNkYWlVcW5YcFRzU3R2SmFEZTNEdUFzZlBoNUpFaGxvcjBXZlZtRXBGU3NGaXM?oc=5
 
-**3. Canada suspects cyber-attack on public services was AI-enabled - BBC**
+**3. 'I lost $10k on you': AI-led program working to protect athletes from online abuse - NBC News**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJYjF5RlVpZUNwTXI0OGQ5bHY3TTdQR3dyLWV4Q3ZIR0J6Z0RMeVFZMTNyd0ZYZGVBa05mQ3Y0SFRnOXZib0Z3WHVFZTBvbFA5UjY4NHdDVVk2MTg?oc=5
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnh0ZlB1Q3dfTnJUZ1ZnSC04Vl9TQXVDbVZicUsxYlJFbEszanVPRVRYN1M5ajJJUEFyaWZ2Y1dwcGJCSi1mdFQwQkxtSGxETHp2bXZsX0M1S0NtWXhOQy1pUmN6X3NXZmdOQmo2NlZORExOMFBLUjRRU05wWExtV1NfUUgxbGhJdC1JRi16OEF6Y3R2NGwtaEgwUjRvdGpKYmFFd0xyYVR1NXM?oc=5
 
-**4. Hakeem Jeffries says Democrats' AI recommendations coming ‘soon’ - Politico**
+**4. CNBC CFO Summit live updates: The future of AI, policy and the economy - CNBC**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1R1ZGxTSXhsd3JFaDc1N09zVTlHc2IwZHpwV21NanZrUWxCSURwYjZaV2hoZkY4Qi00ZXd0VGNGeHZPeC1mUEUyWWI3bW10VG5xdXRkcGVBbHM3YXpBN09VcVJYdHlXckFsdWpsYkZPM3hVeU43aXEtSE5oRGF2dUF5cWU2cTVxX2RORU4xaE16MklDU2N4Rw?oc=5
+https://news.google.com/rss/articles/CBMiekFVX3lxTE4zMDcwOHZob2U2QUdEeVR4OXRuc0VCMUdKNEF1eVJmU2JaLWMxeW1uakpJUmdicG5udXFqYnhBcWRuNzZ6WXhrRHRDVEFoc1d4eV96TFdYTmdZS1NrVzE5Qi1SWlROTDByMmppU08tWjhMakszaFl3em9n0gF_QVVfeXFMTXFrQUx3bzhmNmtWdWtUa3hnWnRKTVVFbjRzeGtQR043eFIxNU1mSVZZMUh3cFJWUi1MOGU0WVFTM1c2RmtPLTd2M00yakFMZHhsR1dnenlBU0VCSnh0M1pxai1UN1pUcllJZjdNQ2ROdDYyemxqSEozaWs1N1Y2QQ?oc=5
 
-**5. Who will clean up when AI data centers become obsolete? - NPR**
+**5. Huang Says Nvidia Chips Were Diverted to China, Reversing Denials - Bloomberg.com**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMieEFVX3lxTE1fWUs3RDdSQ0gwWnlPZWM3ZHpJcWt4UndYYURVMFVMb2dpQmdYUWxFSlM2Y0Y2VjNGQ2xYXzNIcVluNXNTYTk4R0RDa2Y2OWZXb0w5OVg2TnYtSEQ2VWNVNlZNb2VVcURHRXBYNmpxVWxfcmtrRHFJVw?oc=5
+https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5
 
