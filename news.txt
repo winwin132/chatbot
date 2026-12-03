@@ -1,22 +1,22 @@
-🧠 **AI News (02/12/2026)**
+🧠 **AI News (03/12/2026)**
 
-**1. Job hunting? Employers prefer critical-thinking skills to AI chops - NPR**
+**1. Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns - The New York Times**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMilgFBVV95cUxPWDZjb3pCSkU4NXZ0NlQ1bm5fVV90UWp1LTZkWlhPZlJicjhxNzgtemdzZEtHcjNUaHFHdEVnRWc1Szh6ZnpLS0VfcXpqVnAtMlhVcHlkblpGdU50TmE0MFJ6MXFteGd4YVNxU1NaNDlJazdDWVN0Sl9yVzBaMWg1dFBYWUc0UnVDQlZjUE9XUWdJWEJab3c?oc=5
+https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5
 
-**2. Institute unsure AI-assisted mathematician can claim $1m prize - BBC**
+**2. Live updates: Nvidia CEO Jensen Huang grilled by senators over alleged AI chip diversion to China - NBC News**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE92TWFMNlp4RzM3X1hoMzBXZENoeElJcFYzVmxTUzJLZ1luaF9xanNkYWlVcW5YcFRzU3R2SmFEZTNEdUFzZlBoNUpFaGxvcjBXZlZtRXBGU3NGaXM?oc=5
+https://news.google.com/rss/articles/CBMiywFBVV95cUxONjFKbkVTbzc1LWxhYWZEV1VWNkM5aXpwZE5TaG5yeWRKRzhvbnB1bVdJWTJFWTNqcTREWmhKVEVqcHBuWE5WU0QtaEFiVHowZ3lGOXE0emdzMUpRSHJMSkZ1VkFqV2daaVJjUnh5cjJRVTdlOFNrQ3VxOXN0XzZqT25mUS1HbUl2VmRDNFFxV3cydXZ4dUJSRnJ3czRJUkN1WHFpZk5yczlidFlka2lvVTFUbER5YWxRUGRyVXNQLVExb3RVR3JxQkNZbw?oc=5
 
-**3. 'I lost $10k on you': AI-led program working to protect athletes from online abuse - NBC News**
+**3. How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time - The New York Times**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxObnh0ZlB1Q3dfTnJUZ1ZnSC04Vl9TQXVDbVZicUsxYlJFbEszanVPRVRYN1M5ajJJUEFyaWZ2Y1dwcGJCSi1mdFQwQkxtSGxETHp2bXZsX0M1S0NtWXhOQy1pUmN6X3NXZmdOQmo2NlZORExOMFBLUjRRU05wWExtV1NfUUgxbGhJdC1JRi16OEF6Y3R2NGwtaEgwUjRvdGpKYmFFd0xyYVR1NXM?oc=5
+https://news.google.com/rss/articles/CBMifkFVX3lxTE1QVWpRUTF1Yk5rSk9Md2FhRmR4d2g3QVBpRnZMb05ycnR6TFMzOFhHOWhHVk55SmdiQ1l2MzlkV2U4Y2FXWHNWalZuZHFlVzIwNXQ0TFA4VkY1bnJidGpKRDhDS3d3MTRwVHVDZFp3NV9sTFFhMTBkUGZhbkpmQQ?oc=5
 
-**4. CNBC CFO Summit live updates: The future of AI, policy and the economy - CNBC**
+**4. Trading Day: AI, tech doubts swirl - Miami Herald**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiekFVX3lxTE4zMDcwOHZob2U2QUdEeVR4OXRuc0VCMUdKNEF1eVJmU2JaLWMxeW1uakpJUmdicG5udXFqYnhBcWRuNzZ6WXhrRHRDVEFoc1d4eV96TFdYTmdZS1NrVzE5Qi1SWlROTDByMmppU08tWjhMakszaFl3em9n0gF_QVVfeXFMTXFrQUx3bzhmNmtWdWtUa3hnWnRKTVVFbjRzeGtQR043eFIxNU1mSVZZMUh3cFJWUi1MOGU0WVFTM1c2RmtPLTd2M00yakFMZHhsR1dnenlBU0VCSnh0M1pxai1UN1pUcllJZjdNQ2ROdDYyemxqSEozaWs1N1Y2QQ?oc=5
+https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmJSU2xESjBxazdrenJKbFdPUXJ4UkZuenhXdjc1VjMzdUpKUDg1dnFxcUtneWoyX2hWSkhCREE1NjIxOXZUSzR2akpwdWV2WVE1R29uZHgzZ2VYbmdobUdGS2xrWGpqUl9ualAyWkl1YWE4OVVJU2d6RjNRQ2Jja2RB?oc=5
 
-**5. Huang Says Nvidia Chips Were Diverted to China, Reversing Denials - Bloomberg.com**
+**5. Why AI technology is like going to the moon | CNN Business - CNN**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMirgFBVV95cUxQVkg2bjZIWnRBRHhBR2dUWVNjUkY3a1BrWDN1WUx0V2pGUmhULWQyZUYxcjgzRVctR0lwN29Nc2NxX0xRcHllTlFXZjFIcjBqU3pxbHQ3SFRBZHA1TnVfWHdRNVVQbG5uNmo2MVJhVmZaZ1VTU3pndXJVLUgzV1Z6N3Jfb25aQzVIR2RRMXlObWRBWURPY3VRSjRGVlh5UFUtbERWeHBXUGVybzlBc2c?oc=5
+https://news.google.com/rss/articles/CBMihgFBVV95cUxNNXdhcFpiZVdJelJIdFpsYm12aGVoS1NrTkxJYjNjQkpMT0Z3bHFXand2RUlTYjgxZ3duZ1BiRkFEeVNzQ2xKRnNDd200NkpfZ2pHMDQ5RlpfZTVPREZDX3V3bklSR1lrRmt1Z3pWLXVZTkZCVS1DMWs2NXYtQS03c1ZHSWpvdw?oc=5
 
