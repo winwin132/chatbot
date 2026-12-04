@@ -1,22 +1,22 @@
-🧠 **AI News (03/12/2026)**
+🧠 **AI News (04/12/2026)**
 
-**1. Amazon, Anthropic, Google and Others Urge Encryption Updates Over AI Concerns - The New York Times**
+**1. Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMif0FVX3lxTE5pM1ZjU1A4NVU5ZTdzalVqMjREWFp3SGxIdktLZ3VLYjRrQWFjVjdZYnF2M2h5eHY3VnI5M3JYZ0xrcUwzRE5lQnpSV3NKbVhYSWVhY0ZXMnJfc0d5Q005QXpNMmE0SDZCYjgwV3g2a2R1TVR3aXpYazM5RGtBTVE?oc=5
+https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5
 
-**2. Live updates: Nvidia CEO Jensen Huang grilled by senators over alleged AI chip diversion to China - NBC News**
+**2. OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiywFBVV95cUxONjFKbkVTbzc1LWxhYWZEV1VWNkM5aXpwZE5TaG5yeWRKRzhvbnB1bVdJWTJFWTNqcTREWmhKVEVqcHBuWE5WU0QtaEFiVHowZ3lGOXE0emdzMUpRSHJMSkZ1VkFqV2daaVJjUnh5cjJRVTdlOFNrQ3VxOXN0XzZqT25mUS1HbUl2VmRDNFFxV3cydXZ4dUJSRnJ3czRJUkN1WHFpZk5yczlidFlka2lvVTFUbER5YWxRUGRyVXNQLVExb3RVR3JxQkNZbw?oc=5
+https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5
 
-**3. How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time - The New York Times**
+**3. My 3 Top AI Stocks to Buy in December - The Motley Fool**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMifkFVX3lxTE1QVWpRUTF1Yk5rSk9Md2FhRmR4d2g3QVBpRnZMb05ycnR6TFMzOFhHOWhHVk55SmdiQ1l2MzlkV2U4Y2FXWHNWalZuZHFlVzIwNXQ0TFA4VkY1bnJidGpKRDhDS3d3MTRwVHVDZFp3NV9sTFFhMTBkUGZhbkpmQQ?oc=5
+https://news.google.com/rss/articles/CBMihwFBVV95cUxQdC15enUxMkJweFBtTmpvUU1xT0o3SFlfZjMtUXM2MHRITThLZ0Jqa3pPYTVLOTgyUlpFb3NlNlR6NzBRdl9BejF4Z2tmNFlWT0trdU9HSEwzUGJtcDRwOWVMc1R2TmtMSHlNMElNTFQwRnJGOWVIaF9UNXpnZ3lGUzJVUUs3bGs?oc=5
 
-**4. Trading Day: AI, tech doubts swirl - Miami Herald**
+**4. The 5 stages of AI grief : Machine Gods - NPR**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiggFBVV95cUxQMmJSU2xESjBxazdrenJKbFdPUXJ4UkZuenhXdjc1VjMzdUpKUDg1dnFxcUtneWoyX2hWSkhCREE1NjIxOXZUSzR2akpwdWV2WVE1R29uZHgzZ2VYbmdobUdGS2xrWGpqUl9ualAyWkl1YWE4OVVJU2d6RjNRQ2Jja2RB?oc=5
+https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JV2E3Qnh3R0Y3anJlR3VwVXJaRTdDeWRHQ0Q1MS1KYktWYmJGUThobDdYNjBHM2w1Ykp5MkI1SDdpSG5xem5GYXRZUVROaUdGZXBhNkkzYUw?oc=5
 
-**5. Why AI technology is like going to the moon | CNN Business - CNN**
+**5. DoorDash says customer data exposed in AI-assisted breach - CNN**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMihgFBVV95cUxNNXdhcFpiZVdJelJIdFpsYm12aGVoS1NrTkxJYjNjQkpMT0Z3bHFXand2RUlTYjgxZ3duZ1BiRkFEeVNzQ2xKRnNDd200NkpfZ2pHMDQ5RlpfZTVPREZDX3V3bklSR1lrRmt1Z3pWLXVZTkZCVS1DMWs2NXYtQS03c1ZHSWpvdw?oc=5
+https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXZoSHhzLTZNUVdoOWlWdHQ1ZDRORGxoaFhsYVdKN2dqRVpENHZqNEFBYk5YdFkxTzRkeXpObUtWbkgyRmFLWGJydWNSZlRGTFRSSFZYbnlLdGFXNldKY0l4c2lCZEFOd3YzN2FHQXhBb1FoR3lQaDZQT2FqOXBDOG1B?oc=5
 
