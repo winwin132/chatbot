@@ -1,22 +1,22 @@
-🧠 **AI News (04/12/2026)**
+🧠 **AI News (05/12/2026)**
 
-**1. Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ**
+**1. OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble - Yahoo Finance**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5
 
-**2. OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com**
+**2. AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce - CNBC**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5
+https://news.google.com/rss/articles/CBMivwFBVV95cUxOSGh4ZUc3V25vS0lWYlBFcjRncHRIemZHR0x5WjE1eWdzdGRiVUNWTDdKYWs0SHdJbC1BV2tQMXBlZkl5NnVRNTdxNENfVFRlUE84N2RyVDVsbjlHTE9OOV9QcE1GNUhnVUx4RkpuS2dUWWtPQ2dhcFREblQ4LXdkclFoWmsyZl94SkdqcWtDRG9iRmtZOTJvWlN4ckpPTG9vbVo0aGl4YTl2eGZhTFdFVl9VUHVpRS1XMWliSllhMA?oc=5
 
-**3. My 3 Top AI Stocks to Buy in December - The Motley Fool**
+**3. Wall Street records sharp drop as Nvidia sparks fresh AI worries - Reuters**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMihwFBVV95cUxQdC15enUxMkJweFBtTmpvUU1xT0o3SFlfZjMtUXM2MHRITThLZ0Jqa3pPYTVLOTgyUlpFb3NlNlR6NzBRdl9BejF4Z2tmNFlWT0trdU9HSEwzUGJtcDRwOWVMc1R2TmtMSHlNMElNTFQwRnJGOWVIaF9UNXpnZ3lGUzJVUUs3bGs?oc=5
+https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw?oc=5
 
-**4. The 5 stages of AI grief : Machine Gods - NPR**
+**4. First-ever fully AI movie hits theaters as Hollywood grapples with the technology's growing use - CBS News**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JV2E3Qnh3R0Y3anJlR3VwVXJaRTdDeWRHQ0Q1MS1KYktWYmJGUThobDdYNjBHM2w1Ykp5MkI1SDdpSG5xem5GYXRZUVROaUdGZXBhNkkzYUw?oc=5
+https://news.google.com/rss/articles/CBMihwFBVV95cUxQOFlTVDhxSHJHLTRKX20xWmZxMFRQRm1VMG9oQ1RQS1A5OVplWVJTMGlheGd4aXZHcWNFMkMwN05rajN5QzhRcmdwRlJDTFZnSzRrZUNJekd5b1J4Qk1tN3lqT0VXUm00UWE2QTlzcjNrWjR4N19lX2lQaEhBSlBpbmRGT3NJaDQ?oc=5
 
-**5. DoorDash says customer data exposed in AI-assisted breach - CNN**
+**5. Meet the actor behind chatbot 'AI Emma' - NBC News**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiggFBVV95cUxOMXZoSHhzLTZNUVdoOWlWdHQ1ZDRORGxoaFhsYVdKN2dqRVpENHZqNEFBYk5YdFkxTzRkeXpObUtWbkgyRmFLWGJydWNSZlRGTFRSSFZYbnlLdGFXNldKY0l4c2lCZEFOd3YzN2FHQXhBb1FoR3lQaDZQT2FqOXBDOG1B?oc=5
+https://news.google.com/rss/articles/CBMihwFBVV95cUxOSWlTandBb3lVYmFMSVEyU0ZwVEJnMEVtWFNlbWQtS2ZvS2Iwd1hzOEdCYjV5TGZCTlBIdWZQSlM3b2ZBdmFESEpPYlV4eW1TaWt3SDRaZUM5Q0dxX0pNYUFEY05OaVlJWHZmNGlqUDMxWFowZzRTY3MzVk1yMi1DU081b292SW8?oc=5
 
