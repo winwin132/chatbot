@@ -1,22 +1,22 @@
-🧠 **AI News (08/12/2026)**
+🧠 **AI News (09/12/2026)**
 
-**1. AI told the BBC how to build and detonate a bomb - BBC**
+**1. Anthropic restricts Claude AI models from being used to break cryptography - CNBC**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE52Mk1vclp3blVCQ1RDVG12c2tnOUV1WGVXd0NTUjh1bDMtTmljM0U0MHZ2bktmYWNwS1d4dHZCZjUzMC1raGRlazd6MEpDcENISExxVncxMTFYQlE?oc=5
+https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5
 
-**2. New York Times sues Elon Musk’s AI company for copyright infringement - The Guardian**
+**2. Anthropic bans using Claude chatbot to crack encryption systems - The Guardian**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2s3cUpfalh1bV9kbzI1Y3ppYVJKNmxiMHJSOHhJdjdpSDFkXzdKX25DTWREckVsRzI5c0FzbGdYd0xYNHBtMkZfbDlrbHFLWFlVWEtlTUg3N0xiWk5Tdm1tRWt1d01IUzRjLV9hblJGVUtDMDV6RlhPVHNuMENITGdxWjJDU0hNa0xlX2R5X2lVX0hTak1MNmlXZ3VIUzZYNlRfVTY1TXFNNDJaa0FSeElmaFpfV3M?oc=5
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2l5QVBfSnlYSE9qdWpJVGhscllCMTN6UUxvU2lRTzhJeTQ0Y1JqbGxNSU1kZFFsNzNBaDYxNEZEZTEzQVRrNGphVDNRWGlTS29ZeE9MUG9JOGV6dEdqN003d2tjVmRtRFFhTDhja2FidFpGYThGT3B0dlZ1eGY5UzNldGxOU3B0?oc=5
 
-**3. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing - WIRED**
+**3. A.I. Encryption Alarm Bells - The New York Times**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjJaMGZHZDlIcDljN2E0TGRzakkyWHQyeEs5QXpZbzZXa2ZyakpzTEFtRm9UdkhjYmlRcmVzR1ByY3ZUS3Roc2RFQ0szRm9MQjRtU2pqaDZvNEFnSU1MaGc0S3duUzgyZUVxYVV4TTM5NHBtVFVmZE02bVRybWF6ZDVUUVpYTlJlWW9tejZqNEdtQXJqSi03dDdB?oc=5
+https://news.google.com/rss/articles/CBMie0FVX3lxTE5WSVRvbC0tc2E5YmtJYVFkMTlVU1R1SU9WZ2ptMnZyX1ozcm85NVVuXzM0QmwzSjhENTVfQ0FZMHp1UzVTUUt5MmJOYTBrOGs3NzlXYlh6Z3ItMGdWVVgzM3ltSWRHTERfeUdxd1BBV3lhS0ZNbGdaYzdHcw?oc=5
 
-**4. Whose Language? On Literary Prizes in the Age of AI - Literary Hub**
+**4. AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiekFVX3lxTE9PWjluTHNvVVEwUVNBY3laM3Q3UXAtRFZPWmdXb0NJV2R1R2R5VVFnN3lPOU5yR1hrQ2QzcTFJT1pwbFFRRHRjVm1fcU90ZVJZd0w5TXRPSWZDdENfT2h5SEdhRjd2cWRnbjBxQkhwWWQxMEpjWkgtWGFR?oc=5
+https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw?oc=5
 
-**5. Who Owns Your Face And Voice In The Age Of AI Digital Replicas? - Forbes**
+**5. Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed | Nvidia - The Guardian**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMivgFBVV95cUxPTjdsZ1h5cFh5VFlPd0Z0UGRxYVNGb2hCRzdHclpQU0I2bG5hTHN1YnF4UmNlZnowd0pvZXZaX3k4RlM3aVR2eGdZOXNrMGpBX00zenQ2SHNLUHNyTElZdFhSY1ljWDdIS2cxX1lfOWJ4bk1SeTEtTVJ2bXpoV2xERFVvY19jV2FMbmZuM2k0ampnS0w0RDZneUE5d1VsZHN5QjRZRTlwb3N0VS03U2trcF8xZ1drNmphMWdTQ3ZR?oc=5
+https://news.google.com/rss/articles/CBMiowFBVV95cUxOV3NDOVlMSmdEMVQxM0tUT21xWkQ0U3VPWHF6TkhuU2lWeTZtRzlFLUdnbmJFQ1JYa3VZYjM3NTY4UUtXLTdaN19XZmpERkpvcWFHVklmS085SHp2M1k3aEZXVkl4QzdoelktNzdERWtTZ3NuOUM1aTc3Z0diTTRwamFBcHdfU1NDTG9QSkFMeUotMXJ0VWdTcjRXbmViMXBpX3ZZ?oc=5
 
