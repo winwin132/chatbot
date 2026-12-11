@@ -1,22 +1,22 @@
-🧠 **AI News (10/12/2026)**
+🧠 **AI News (11/12/2026)**
 
-**1. How much water and electricity does AI use? - OpenAI**
+**1. Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates - CNBC**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5
+https://news.google.com/rss/articles/CBMid0FVX3lxTFA5TklQYXBMdlZIVUUtMEs3T3hKSjJrVkxFVWo2QUlramtDWU52UmctVDlVQWx6dkF3R3FTMWlyQUhhb1Fwcy1IQ0VqY3pPN2ZPdVFJQVpQX24xWGNTZnJCdmFPSk96VVFVOV81NU9BMWJQZk15UlZF0gF8QVVfeXFMT3lkaVUweHFONVM4SlZoS3NZVVBmLWpPUmo4aHI0VWNxT3Q2dnl5MkhXUGdUdGZISFUwMHFYZmVaUDJGaWhxY016Zno0cDlCWE1lR1dGeDZ5dzlkVkJta0hVRWNRSmJCLUkzTGNRRGRzNmFtSW8wRHFBQ3dyNA?oc=5
 
-**2. Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap - CNBC**
+**2. Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMia0FVX3lxTFBDYU5xV3NBM3R3Y3R4TFB3MnhVMWE3cjNBU1BXSHFQamcycVFzTnJtdk1fdUFwV2xOMUg1V0t5SzN0amtSMnAzS0k3SjYtOGZCLUFRcENWWlBfZ0g0R1QzYS1RRWk3SVVmMzZB0gFwQVVfeXFMTkJhb2xZLVllUEdDM2ZEeG9ITmd3clRDUlJrc3M5dGI5NDZRdGl1c0pCd2ZOdkpNUVVZRWZzTXQ2eXFUUkhsZ25MU2phd3hxY3VIVS1BUlk2c1FwZ3o0WkI5WjlNRGQwaEVRQk1iOVBSdw?oc=5
+https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5
 
-**3. Retail investors have a lot of AI exposure - Axios**
+**3. Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMia0FVX3lxTE1jM3M1a0RYdGlaQUowMks4TU5LYm5Fb1p6THg1cDViYjNvNVNUVTVUZ1FqVTNjVzZMVmZucFBMdlZuWHZ3V3ZEWmxpek5ZWWZ3Z0tPWDNGSnBTOFIyLUtBYnRtYkVNTzJNY0lV?oc=5
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5
 
-**4. Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker - NPR**
+**4. Anthropic raises AI research risk to 'uncertain,' delays next model training - Quartz**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMie0FVX3lxTE44dnVLMG9IS2k0a2J4X1dTM0tNc1lybXhsZ0xwSmo1OVJGYlNlMWF3bDBOcWpIMjNvS3FwWTVleGtOR3hfdnRLeFdCVDl1MVRpVWZ5ME1qczQwTXljTmhZR3JlZXFrNXlnWE1HX3I0bEQxeWhhTi1Ub1MyMA?oc=5
+https://news.google.com/rss/articles/CBMif0FVX3lxTE1EYWJUR1B3ZlA0S0N6dEh1Vlo3UXpabUcxdWJOVDNDXzRtVWh3SEtNYl9rM2ZSazFqbHhtRnZ2YWdzYW5qQzcxVGRFZS02SDdhS0FDT3FocnhuZmlSN0hwQktHZVhvUUs2YkQ1LWhOaWt3U2RPOU5LR2xHdFRDcEE?oc=5
 
-**5. How Nvidia and Microsoft rallied tech execs against new AI rules - Politico**
+**5. The AI 'hackpocalypse' is coming for you - here's how to get ready - BBC**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2ltTGpWWjRQeV8xSlhYaHNfbmJFbkdobHhNS3RlUkdzamRxU1VkUFBBR3lhOG5keDVyMk1SSWxKajgzdFRuZUM1MmxnV2hNalJWMVhUR1hzYTNoRTlYMHZqemhScUtEUWtfOFc2TGxaaWhnd3k5eWkyWlZrQ21YOE44SE0xY0dNZ1lZQnl4V3pvUW5sX0NiTFdrVzE5NGM?oc=5
+https://news.google.com/rss/articles/CBMingFBVV95cUxNTmpfZjRLcWF5RHItTVhTWmtqTHFpeGhtbkFpRGt3bTFwbk5RTnl1VHBWTjJPeHVvdkpNY3A1WlQ4QUZ4RkUxUENIczJ0LTI4YWRCTnE0TXNXbDNRRkdVUlNVaVV4Q3BndXJxcXRrVDBjYUwxSzRSWVl6TGpiMUtlSFpIUkVnblczS09qX1ZZVk5zdEtWZzJoWTFOZ0xvdw?oc=5
 
