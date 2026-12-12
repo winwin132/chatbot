@@ -1,22 +1,22 @@
-🧠 **AI News (11/12/2026)**
+🧠 **AI News (12/12/2026)**
 
-**1. Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates - CNBC**
+**1. When people with eating disorders turn to AI chatbots, 'sick choices' can happen - NPR**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMid0FVX3lxTFA5TklQYXBMdlZIVUUtMEs3T3hKSjJrVkxFVWo2QUlramtDWU52UmctVDlVQWx6dkF3R3FTMWlyQUhhb1Fwcy1IQ0VqY3pPN2ZPdVFJQVpQX24xWGNTZnJCdmFPSk96VVFVOV81NU9BMWJQZk15UlZF0gF8QVVfeXFMT3lkaVUweHFONVM4SlZoS3NZVVBmLWpPUmo4aHI0VWNxT3Q2dnl5MkhXUGdUdGZISFUwMHFYZmVaUDJGaWhxY016Zno0cDlCWE1lR1dGeDZ5dzlkVkJta0hVRWNRSmJCLUkzTGNRRGRzNmFtSW8wRHFBQ3dyNA?oc=5
+https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWpGRUVzQXZhQzRLa0ZkYUU1RmY4ZVVjUnl3cFJlT2dVdTM2SkVQLVVTUk40cjhweDBDLWhYbjZGWVEzbm15OU5ibng4T2RWTFE4Y25PeU95RmIxWkpyY21sRXZlOHlZS1VoMDJKRUFXZHd0Y3AyLUM4N1F6bUxrZ1RHUmdmd2VXX3JUVGk5cXdGaEZma0E?oc=5
 
-**2. Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic**
+**2. Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say - CNN**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5
+https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHMwNHp6NjhPSUlXQjR5MGZPUFA4UW5RcGFwZmxUYXk2cVlUb09ubUFmcFRqX1QyaElDMGVZUG02WlhXcTdKQ0Z0OFVhaTk3WU9WamEwSmNDQmNZeTd4dGhwQ1hUaHl6a1VRX2hFQ1lIZWRyLW4xdHlSemc5X1h0QU5FaUVJSGhTZDNqckJ4MUQxMGloLUZOem9yeWNHNktfS2c?oc=5
 
-**3. Anthropic raises catastrophic AI risk assessment, CEO criticizes tech leaders - Reuters**
+**3. Why the AI Growth-Boom Scenario Requires a Leap of Faith - Bloomberg.com**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdzA2Q2pEX0ZhQVV6Q1hUenV2cDRUd3lmZXhxV0VkY2xMd2luZURqQS10RnhJYWFVUFY3NGtJX3llSVBLMkhTaHRLeDdieldWdjhQbUwyRU5iOXJZV3QxblJINzVIVnh3U3hCT2NhdkQwXzRPRTdGZmdlZmxyTjJ2Y3FJeUpwQm04ZFB1d19kdWFtY2taSXJHTmd3ajg0bUs4eTZ3dllfQjdQQjNWMzFyRzIwd2d5M2hH?oc=5
+https://news.google.com/rss/articles/CBMitwFBVV95cUxObUR1aFRtdGktODdJVVR5NGZOY3lEcHFpTWNycmVqbmJEMTBhdUVXZ1pfN0Jlbm55Y2kzdEJIbC1FOXB6aGRlQWxwSXBENlhqQjZRSHZoMnctODBFV0V3UTBMb2NzNDRwYkVrWHJ6akd2WVBzS2Z2TUl0RzJuWFpBSkpWODdGVlYxNnpMZWJpSC1wTWFubTZla0tPdnJnNXBtOV82XzBLdEtKNUotWHhlbDBhZEtLZTQ?oc=5
 
-**4. Anthropic raises AI research risk to 'uncertain,' delays next model training - Quartz**
+**4. AI Security Risks Have Created a ‘Closing Window of Peril’ - WIRED**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMif0FVX3lxTE1EYWJUR1B3ZlA0S0N6dEh1Vlo3UXpabUcxdWJOVDNDXzRtVWh3SEtNYl9rM2ZSazFqbHhtRnZ2YWdzYW5qQzcxVGRFZS02SDdhS0FDT3FocnhuZmlSN0hwQktHZVhvUUs2YkQ1LWhOaWt3U2RPOU5LR2xHdFRDcEE?oc=5
+https://news.google.com/rss/articles/CBMigwFBVV95cUxPajFKeGJiVzdjc2RJQl9vdFRCTWFwTVRNWnplbWw1QWJMU28tVFNkTmNXeU50d2IxOGE5QjJUUlZ4dzBhdEpCVms5UzMzOHlTcURVdjJrTzJrZzNLYno3V05ORDRfM1lFSk51a0dtSDU5ZE83WUM3VE9Lend6akVBLU9hSQ?oc=5
 
-**5. The AI 'hackpocalypse' is coming for you - here's how to get ready - BBC**
+**5. You're probably not using Google Maps to its full potential—here's how to make the most of its AI travel tools - Popular Science**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMingFBVV95cUxNTmpfZjRLcWF5RHItTVhTWmtqTHFpeGhtbkFpRGt3bTFwbk5RTnl1VHBWTjJPeHVvdkpNY3A1WlQ4QUZ4RkUxUENIczJ0LTI4YWRCTnE0TXNXbDNRRkdVUlNVaVV4Q3BndXJxcXRrVDBjYUwxSzRSWVl6TGpiMUtlSFpIUkVnblczS09qX1ZZVk5zdEtWZzJoWTFOZ0xvdw?oc=5
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcTNoWVg5NWYyZlAwbnlJTkRqTUVvbnFmR19uSXItd0VmaVhwcHY3c1RWdWF0Y0lScTJ6YW95TXJDWDNXTkNidXZRdjNMZGJaQm1tQ01mUWllRmxHUURNZ0dWWWJWdTgtQ3h2aHFVdVVNd1ZjeHNBTTF3ekFLNHl5VWJ6a0ZVNkNMamdJ?oc=5
 
