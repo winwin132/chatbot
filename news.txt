@@ -1,22 +1,22 @@
-🧠 **AI News (14/12/2026)**
+🧠 **AI News (15/12/2026)**
 
-**1. Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is. - WSJ**
+**1. Oracle Sits on an AI Knife-Edge - WSJ**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw?oc=5
+https://news.google.com/rss/articles/CBMid0FVX3lxTE5adUZVdTZ6MzNzMW94T21WSXYwR0dZZGtMb2FiUURvcVgzUGluZUdZb3BDbG9MUVFpUlgySkYxMGdpWFNrbm0zZWhUa3ZydHFmLWdncVk0MFQ5YnVnbUdQYmxtRXpuemROeGFudnpOZVRiVzJXZUJF?oc=5
 
-**2. Opinion | The Big A.I. Safety Risk We’re Ignoring - The New York Times**
+**2. There Are 2 Negatives for This AI Stock in Oracle’s Earnings - Barron's**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMidkFVX3lxTFBLYnRoZnNuSzF1TlhfdWpDQjJheGRlalg4M1JDS0hBX1JjejdZcU9fdWdyd1JnMjJ6QmhlRURzU3o3QjR6VnZKT09PQzczbUFzbEZfYms3NVFjNThNa2JHM2htcjVuWC1nT1BpVWgyR0NVeVNXa0E?oc=5
+https://news.google.com/rss/articles/CBMilAFBVV95cUxPLVcwbUp1RTVRVW9iZkdFRzAzSm00TnNMZzlva2hiTW02VDMta0UyZGs2Tlh3RGRxNHJnQkFSV24wSFZOY2Qxd2dTemliYmdVTzB1Z3FfMG5OZHg4VUxnZWNmNjBqT0JFell5WENMNU1sMFk3U0R4ejJ3WjRYS05ET0lwNTFvRl9sNVJKTlM5Zm5oMjZC?oc=5
 
-**3. Anthropic CEO Says None of Its Models Are Too Risky to Release - Bloomberg.com**
+**3. S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up - Reuters**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5
+https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5
 
-**4. Anthropic boss says 'we don't know how' AI models work - BBC**
+**4. The need for AI guardrails brings some early consensus among world leaders at the G20 summit - AP News**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5
+https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkRueHVPVTBmTlBmWEV5cl8yWlVNLW8xUXdPc3o3NFRDQjd5OTBXcC15dTNQWTZIb3NiNmhKSmlCTlFOSWQ0R01rOFZPZEliYnl3Y1ZUdThLMkRrZVVqY01FTDU0UTRiRXRXZkVQVlNXbGdKOTNoYmc3c3dFRXNjWUdrSVJRQkE?oc=5
 
-**5. AI's race to squeeze 100 years into 10 - Axios**
+**5. Trump, Xi to Discuss AI Guardrails as G20 Leaders Warn of Risks - Bloomberg.com**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMib0FVX3lxTE9vczNLZVZqaFR4XzJPNC1uR1FXWGQzX054alJnNzdJeGZKWVN6cWViU002Q1pOWmhIZV9TSFFCNjVGSENuaTVROHkzM1JHT0pYZWNBaG9pQjhucEFYMk5rNDd1TW03TUJJVi1KR2VQaw?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxPc1ljRkJqWjZVc1RkWVEyZllMS2FyakphV0hoUnRZTFJXUXdCUHlaRkdDMTRNTFkzYm45d1ZtdjVkRlVmRG0yeU13SmhDY254MUIwLWRsWVpEMm15NXIxc0RTQkRsc3NOaDhibnN2S1pjRkNPR0p3Y1c5SG9PLWJGTnVzQjRUdUpQT0xPV3JaRDM3akdXWER5V0lPS0FMSEEzMlpRODBZQ0lpdzlvaGpkYzFjdw?oc=5
 
