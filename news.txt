@@ -1,22 +1,22 @@
-🧠 **AI News (19/12/2026)**
+🧠 **AI News (20/12/2026)**
 
-**1. Expanding our safeguards on AI research - Anthropic**
+**1. F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties - The New York Times**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5
+https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5
 
-**2. Second Google engineer resigns publicly amid AI concerns - 10TV**
+**2. FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ - TechCrunch**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiygFBVV95cUxOdmxrUF8wNHZtMnNTYXNDSmgtSHZkN0d5ZUE1d3lrVS05cnZJekZPcVNiWjlJMm1fTk80UmV3YVUwdVNVVEVub050UVhIMFFEOG9kN1VlNk14TEZhbURiZE9aYWJpck1WR2VQSVNNRzhjdjZZZmctRmI2SWlpNW5maGNLUlVQeGFUWEYwaWZUX1VqcExWbFdFLUVaRWJ1QTNRN3RGVGRlclFYdWI2NzBOZGNnU01tb0pkeTVtckxmZkFMQ3g3U0Fxb3h3?oc=5
+https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlVhWUE3alE3Y19jODZrYXN0MWpPSnBubFVGal9Qamt0ZmM5NW5ON3VvX0tCNVVJa0xvaGp5QzhRUzczN1FQWkRpTy1MWjE1dkhGYU9EaDVKaUgtaHdmNUZ0d0xGd25sSDZCOHB4VjNrR3ZEaGFyTTNfZ2lvX2tWMHp6Vlp6Y2ZmRUJ6Uk1fMTF5X2JoRGJWNkN5UkthQmxWRW9EazJYMGNjSG1mZ21YLUxESVpCUjNkSjZHY0JobC1XOE1QUVE?oc=5
 
-**3. Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian**
+**3. 'To Put It Bluntly...': FAA Whistleblower Warns Of 'Substantial' Danger From AI Air Traffic System - HuffPost**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5
+https://news.google.com/rss/articles/CBMijAFBVV95cUxQNVNXaWFnRUZkcGtldmZkeXdUQjBiMm1USXFTMTlpYkpDTXd6SDRqX0NHZlVlRnk5cFNMMzBEZWJpcXFMS0lsdTVnclhsSlY1c0hkVTN2SUY2NUVTR2hwdE84b3FidUotRWpucmxTUERGVng2djN0bGM5MHNlMWFGQlIxSlBNd1ZBbnJXMdIBkgFBVV95cUxPekt4em9mWTY4S1pvRGM1dDQwUy1LYVNyOEhBUDIxbTJlb1hhQXZYMUM0VHFMSm5oSTF5M2FFUkpGdVVhUkdjMjJMY3dLcnZ0Zms4bUxCTkpCZjRLWHNsNGNDbFhJZ1h0QkZRNmlQR09iNTBYM3FISER5cGw0cjVjR20tb1V3bEgxUXVTS1VWalpEUQ?oc=5
 
-**4. Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI - Newsweek**
+**4. ‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’ - The Guardian**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXEyN09kTXpwNFB0VjR1clpjV2prUTZBQTFNcWZTTHUwdWNObnJjb1dKYUNtUkdYYkJfXy1YYXlRSUotMmNZaTdqYjdQVnRJTXQxVEpsQ0VGbVczZ3pfdm5qTVdBLTZtMTVHSlNEdERBTTRScjU1aUtFV1JRM2dqOTZCeFdtNkRscnUyMjBCMjBJakdoc0lQcmxHUQ?oc=5
+https://news.google.com/rss/articles/CBMingFBVV95cUxQcV80T3Y5NXZfTWczZF9vZXFjYzRUc29JLWZtZEZsUEZoS2hMUHVoR3c5alg5WnNaWDE3eE05d2Jfd2p0MGo0WkdfVDB0SkwtaVdjMXN2akQ0ajFxaXNnUG9CNWxieG1wcF9XYU1Scml5ZWlQSXMteGM3ek9CM1dCUnJDVktpRzlHdXlSSkFpeWNHblV0blYtcHBjZmhDUQ?oc=5
 
-**5. Google launches Gemini Helium AI model that can cut coding costs - CNBC**
+**5. His stunning exam results sparked suspicions of AI cheating - then he was found dead - BBC**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMidEFVX3lxTFA3WklGRE1VQUFuRFMxLS12WW93MUFVTGZjaFlkOENiRVlQZFNqQW9NbjV6Tm9QTlNWc3RwcU1idnI4Vkt5eDZKSmtic0hmcHUzWElvRkRvcmhUN0VXWjZRSXE4NDlHekhrVW9QRUp3WTlMRFN20gF6QVVfeXFMTjlUUjFKb1h5dkFsLXZxZC15X1hlYjR1SGVldFJEeHZrTDk4aVgwa1JEZmZzMkhyUG1ISTNicDVKX1c5MmxIdjhxWnZGNDN1RTdURFA2azkzRWZ5RW5pUkpIWm1rMXJ2VW5YTjN2S25XTEF3R0h5cDU0MVE?oc=5
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tY3RRem5TVVRiRXM2bndKbFJDZDNoODA0aF9IY1E4NWRFNTYwVVVtZnZCekh6Yk8yeWhmM25lcGJWUGFrWTVuMEx3UzJXYlRyMHJZQTEwWjhYaGs?oc=5
 
