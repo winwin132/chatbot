@@ -1,22 +1,22 @@
-🧠 **AI News (22/12/2026)**
+🧠 **AI News (23/12/2026)**
 
-**1. OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry - The New York Times**
+**1. Inside DeSantis’ Mar-a-Lago AI warnings over crab cocktail - Politico**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVNKMy1zU2Q0SmlCN2xPbERFS1EwemFyT01HcXhNN1VoSHdjSkp0X0NEMHdhRk81b0FkV1Y2NzdIUFJFRUwtS2pfVEZreFZ5RzhuakEtU19rSVJpMjZ5MklGeVpxRUVjZzdoUjQ3dnc5YkI4bDNoSXRETFlmRTVpemowZWlxM1VuQVRuZk1qVkNrU3g4MldvZUhYbGo?oc=5
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOXBqRHFobnAtNTdEYzQ0N011a01LaU9HdHlOZDNQclRpUTJPVG5QdEUwNGxXbE1CU1k1R2pIUnN2M3hUMDNuVGxZLVd3TlY5clNRV0tlMVhVZWhVdVBNRC0xUmpWa0M4ejZ3TzJwbWNxdnhXSGFxenQ0YnBxOXZ5Ym42TkZhZFk3c1NMSnREdFVZQmVpempIdjFBdjZuNGJ0Qmhra2NzYVdKbnc?oc=5
 
-**2. OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters**
+**2. Humans designed their work with a personal touch. Then AI stepped in | CNN Business - CNN**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5
+https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw?oc=5
 
-**3. OpenAI shuts down AI model after it created virtual world for 'wedding' - BBC**
+**3. Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5
 
-**4. US Congress passes AI chip export restrictions in wake of Nvidia scandal - BBC**
+**4. Anthropic expects self-improving AI to arrive by next summer - Financial Times**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5
+https://news.google.com/rss/articles/CBMihAFBVV95cUxNbkZhNGNFYWhvN3ZtUF9DSkJUa0ZNcF8yS3dTaGl4R3d0clpoWnVSR2c3X0s0WEIyaWZjanlHREFrNnpTdGtKeGIyMGhmMVozcUZZc3NaRXJMN1YzTDNIUE1SR0M2b0JycXJ4a3VvcFdhSUZTaHhLU2hIYmtDamhOd1hpb0U?oc=5
 
-**5. House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout - CNBC**
+**5. Anthropic’s safety controls insufficient to stop rogue AI, researchers say - Al Jazeera**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMifEFVX3lxTFBLT2FwLU1QVVJndlNKZXQ1ODZBSUJCNUY0QkUzdUpGN25Hd3F0SGFuZ2hMenRjNG1XNW1aaW5VcEdqWTluTXFVN2JWZVFXMTlLaHlxczFldjdvcFRsQ2VQUkl6SDAxSV84Q1FxRnZsaXZqZnJSUThhYzE1QzjSAYIBQVVfeXFMT3J2aGtXdzZOdHBEWDVhcXlRVF9qWG04Ui12V0tzYlh5eWdIWEd3MG9hVzd5aVlKNkNmM3Z6c0RLNUlxVHpZSUxBaVpicS1teXJVMU5aNG1lVnp6UlJqSUFCa0pPQ0FSTnM1Qm9oQk1vaFh5RkxpcDRVeUR6QXBSYUdKUQ?oc=5
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdm9JOFN1T0ZCWGh5anZjOEk4RWd4MktUUHlOQjZqbWljT3NHVVJHYVZsUWJiaVJ2aTZkZFQ5RUtsanlJdHJlNm5kQXozNGl6SXBrWGltMGw5NURWRmtUTkxBaXVmdThzLVdlYmRDb21USU1vSVhwcDhzRkdSMHdYeHRTUHFzRFI4MHByTzBuOXl2VHZydjJmb1RJYm0zWVR2VERsbmxUUllOc09zNkw1c3VGd2NjejB40gG-AUFVX3lxTE94MW85SkdXanMwSmFyRG44NTBvZmtvb0d2UXdodkdYdlFFRFRvTUJUckJLajdSZnpMY3YxVUZRV203aGRjdms3VUhIcVJJVjF3VFU5WXJlQjJiX1U4aU5zd0Njb2ZiTDVkR214ZVpuSkZjRUNCVUhWbU94Vk1rdDIwVTVueUt4eU1lUTZXcDBYZ2x0NzQzZGdQbXlRd3FDTUgyYkRUZUFSMUVSM0ExWnZmVERmS3AwSXNmcGZKc2c?oc=5
 
