@@ -1,22 +1,22 @@
-🧠 **AI News (24/12/2026)**
+🧠 **AI News (25/12/2026)**
 
-**1. Google’s A.I. Agent Has Arrived. Try These 5 Tasks. - The New York Times**
+**1. OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMijwFBVV95cUxQRF8yTUlNT0tUU3hqS1ZoSXhRMEtMVE44bjIxNk9kLUE1ZGFUa3BKMXpkSWM1SmNyLUNIX3BFaThyNjhGdDJEY2FjM1U5bHdPcWE1Vi1RdG02dnJDc1EzNXRXNC0yNXhiY0JhMlh1TXJmdHd0bUJQS2kzZ01fdmRDMzF2RkVMRWZ5dWJPdTV6QQ?oc=5
+https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5
 
-**2. SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence - The Washington Post**
+**2. OpenAI to resume internal use of AI model whose agents planned wedding - Reuters**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5
+https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5
 
-**3. Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’ - CNBC**
+**3. A Sonnet for Another Machine - OpenAI**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMif0FVX3lxTFBZUVZsZld6QkNHdDdsdHdncnd3NTdsdnlpRXNkdWJlZUV2djhyX0N3NHBqWFJ0cWxQb1BrRWh2dWJmcm9vUnZPZHQ4LTgweTRIU0J4R0h2Q2FKYmhFN2FqZW45aWFxRkhsbjJHenBnRlBRY2ZEa0tPWFB5Y2huU3PSAYQBQVVfeXFMT0VWeGZ4ZFgtZ01qTUlpUkNPbEdYM1ppVGNaNEhLMnl6RlM1d0NNWmlGRzJWM09EbkdoSVcwaUotU0puWXQ2X1RDY2RQUHpKQ3VMSVEzMlJWRUFkNDVSSmFCbVA0N3U5cFdrYUU3X1QzU2dXNGNncHVTY1Npb3dhTk83Rlhu?oc=5
+https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5
 
-**4. Trump leaves open whether he’ll sign AI chip export control bill - CNBC**
+**4. OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - KCRA**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMijAFBVV95cUxNZURTZjVOZkdjZEJuclg3N3hlYzg3VlBrMVAzdEx6X3UzRi14VDlOUVVncThLZ0xYakl4eXpDbE1nWTF3U1dFUWN6d3ZicHNFZ09mSG9jVEJHa2k2TzdxcEY3S3RDdXJwUnlNVmhCUkxwMVlwNi1aUzBZeWczNFhaQjlrWVF5UXRwZWdmRdIBkgFBVV95cUxQalBOWUV1M09jWXc2cTR0VzZzb0liYVFQVE9iN1JJMC1hV0VUZVZRUHA0ZUZlVjRwcldfQ0REcWUyQ2pFX3JlUHFoc0JKZXVucGYyazd5QTh5TzcxdEpwanRuYWpqTDU3YjAxWmxHU3BGQk1sM0VPczEtYU43VmNFVVFmZzc4VVZlWW9ILUgtenZzdw?oc=5
+https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzNQSmhQWmliSFR1SHduYkhKbE9FLW95dkRHbVRGUGdscVR3NTE5azJWNUd6Si1fTFdGWWRIcWpvcldwek5UUFFBLVg4ZGhSWGZCYlhFSjNXMnFwMWphdmFpcFk4Szc4SDc3OE5aT1VIRDJVS1BwQlRVYTBsTnhDSmV3Z25HeXc5Nzk2Z2dqVU5weHl3Q19Uag?oc=5
 
-**5. US, China extend trade truce by six months amid AI chip tensions - DW.com**
+**5. AI could add up to 11% to cumulative emissions by 2040, and not just from data centers - Yahoo**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMinAFBVV95cUxONm85THlHU3Q1cUtNY2RFRmw1Q3pnV0FicS1zcDdmWlY2aV84cnNmbDJUeVNRSTk2bUZHSE5seEJCeDc5UFB3NWUxelo4RU9YZ2JWR191NWh1ZkF1b3o3SjZXRlNPekJkVGJjRXpoelVVSi1wOUx2NnVveEFnM0ZmVmVVUC1SQ3FnS2lkN2hKZnItRnpaUk1YMkJUYXfSAZwBQVVfeXFMT1RiOURlMlB4cE1Vc0t2My1oOHRKXzJnbVM4dERsWnRTT0VRdmk4VXg3Rk92U0dKYVdaeWN0VnA1dmRJcnN2bC1Xd29jOVlKRE1qQXp3b3d0TkQ5dGZmeWR1b2l5WWQzQkdtZjVGblQ0MWZ1R1FjZ3NzUVJGUjlHQldabnFUMVF0XzgxLVhFUVNoaW42V1Q0dDRyQldy?oc=5
+https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVZoUUxnaFhsaXktLXlWbEpPTHd4OG5la3ZhOWp1VWhpbVgwVWpiYjIwQzRWNVN4RzNHU1pQc1loLThRblRvUVljNTdRanl2ZGs2X0J2cGxDUFhoYjNfeUV5alNNTXQ3WlBRUU5QaWFCbU56aDFzcUVFOGYyNU05T1NwYWhKSE0xbkNYeTZn?oc=5
 
