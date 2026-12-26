@@ -1,22 +1,22 @@
-🧠 **AI News (25/12/2026)**
+🧠 **AI News (26/12/2026)**
 
-**1. OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding - The New York Times**
+**1. Trump says he will approve crackdown on Chinese access to advanced AI chips - The Guardian**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiggFBVV95cUxPSXdueHdFZjEtZC1OS2psYmVrNktTOGZpbWtnNV9HSkoyR004VXJfTFpyVGw0Tk55a1JEcGNhNXhpWnZ4Nzlfakt5UEtnQzR3dlJINjAtRjR5eE5CT18wRnQzQ2V6MklKd0txM1pLd2RQVG5CZVQxSkVpTGRYRkJOc2pR?oc=5
+https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUh4QXlUWWpwNkFrLXdpUWI5aE50TzFqRDMzbkFmNDNuT0ZYR280Y2NqNWJWalJSOUd2ZldJT1RxakVRNlNyYk9FZjJVUkE4R0ZDMERKLUhVOG5HMGtzcUNWT3RicFJ6cllwTVlHc3BzemJUT1FKdFNSaWhiNEtpUDgxclpmY2dhdFF2WVZfMTliZw?oc=5
 
-**2. OpenAI to resume internal use of AI model whose agents planned wedding - Reuters**
+**2. Trump plans to sign sweeping AI chip export bill as China threatens countermeasures - Fox Business**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5
+https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnlFdGJ1LWF5c2IwS2hYVXdTblRIdk1DVk1RN1cwNkt1YVg2TE1tR0tRT3pUeHFyaU9tblkyQzRIRkJ0SnQ3ajQxVU5ySWZkekY1VUZnTjlDN3NsTTZoWVlXNlh3emRocjhETFpOVDJDbmQtb2IxQ2tSTV9NbkFVdUVNR3R4TUXSAYwBQVVfeXFMTXBIaFc4bjdXbkZJYlNBMzNseGxEWHlRMGdhUEZBd2hoZl8xQTAtc2h5aEZnYTNESVRSTmdfMloyTzVIMVdkT250ZzQtUXRua2RZNUtzSEFDTG1oLVhIQU5vN282a2NfYW4tUWdNZkIzY1g2cUNYaS1NV1JhaFNjMFJoeWFpR3RzdzlBWmU?oc=5
 
-**3. A Sonnet for Another Machine - OpenAI**
+**3. U.S. Chip Crackdown Could Buy Time in the A.I. Race With China - The New York Times**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUGJCNFBQbEc2YXJLREJTMVpRLUxLQXJBOU5EWjlPN2RaVG9vYUxwbmp5ZTh4bk9jX3NHbDNvdk1LcnRod0VaTF9qMmVjRjM0VXhmSGNLeHBXcXY3S3hXRHNsOTd0dmh3N3F3cS1rbjRLWExvR2xmNWE1anRFc0pERWtrczZfdFlN?oc=5
 
-**4. OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - KCRA**
+**4. Pope Leo’s ‘Wake-up call’ needed on AI during Christmas message - CNN**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMimAFBVV95cUxPTzNQSmhQWmliSFR1SHduYkhKbE9FLW95dkRHbVRGUGdscVR3NTE5azJWNUd6Si1fTFdGWWRIcWpvcldwek5UUFFBLVg4ZGhSWGZCYlhFSjNXMnFwMWphdmFpcFk4Szc4SDc3OE5aT1VIRDJVS1BwQlRVYTBsTnhDSmV3Z25HeXc5Nzk2Z2dqVU5weHl3Q19Uag?oc=5
+https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWxWdXM2MVpIUzJBWmhqNnkyVDI5MTdBNVNEeGFGeExkeWpIaDJacE14QjEyNExZckY2YndVelppMWVoSWFESlZTNXFEa1NkY3JscF9hWjZjanRFRjA0elJtdmdxS0lBNzEzZ1dGVElnaWZrd0xKdVJ0OXVrSVE3M1B0X3FYdUdHaS0yS1RhNDRnMlYxSHlWbEQ2dnlsVXNnamRYMXJn?oc=5
 
-**5. AI could add up to 11% to cumulative emissions by 2040, and not just from data centers - Yahoo**
+**5. Pope Leo issues Christmas 'wake-up' call over AI and global wars - Reuters**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVZoUUxnaFhsaXktLXlWbEpPTHd4OG5la3ZhOWp1VWhpbVgwVWpiYjIwQzRWNVN4RzNHU1pQc1loLThRblRvUVljNTdRanl2ZGs2X0J2cGxDUFhoYjNfeUV5alNNTXQ3WlBRUU5QaWFCbU56aDFzcUVFOGYyNU05T1NwYWhKSE0xbkNYeTZn?oc=5
+https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5
 
