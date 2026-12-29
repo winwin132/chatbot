@@ -1,22 +1,22 @@
-🧠 **AI News (28/12/2026)**
+🧠 **AI News (29/12/2026)**
 
-**1. Adalat AI, Nyaay AI: Indian courts have more than 50 million pending cases - can AI help? - BBC**
+**1. AI’s Impact on Jobs Is Becoming Clearer - WSJ**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE02dnczQ081Zi1vOUJoVXdFZVRzTGRQWm9JNzRLc29lZG80amRBSlhhSkNKSDM5VmlmbnVKVGstaUE2M1drWm50NlViSmJlcVJZS0xlMm4wU21faE0?oc=5
+https://news.google.com/rss/articles/CBMigAFBVV95cUxNaHB5eHJScjRfOHlXalNUcHRuenozZ2tKOWpCS0R2VEtldmxoQ1Fnd3VGUlBaVEc5UjN0UUFyamZBTU9kLVBGVnZYcGc1cW8xYnh1bU1ZNWo0cHpObG1fbmJtU2pUY0tpVWEyeHhUT3JNeU5WMjRQOXBoVU5FQkNMaQ?oc=5
 
-**2. Trump Says He Will Not Sign A.I. Chip Bill - The New York Times**
+**2. The year AI broke our faith in the written world - The Verge**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMimAFBVV95cUxORzBnZDVRRnQzV1A2U2Q5V0NkcW14NUZLX2ktY1pyekxXclpYMk16dkxDOFJGMzY2RWdNaXBYMjNFdU52WExWMmdOeXAzY3dUNUJpSWJVN0tMbWRrWHNLdmNRNy1tZlFwVjFTUmhXZ3pfRklwYUg0TkFrbXFDZ1Y0OXUyS29FSWZDUm5YR2V6OFVZaElnVlMtTA?oc=5
+https://news.google.com/rss/articles/CBMibkFVX3lxTE1pbEJGYUVXdFlyZ1dPemZ6M1g1Rm5FNXFyQmk0RlhlakxsMDZIeTJZd2RodmVUU0V5S1lBeDBoNHhtUXVVX0ctTEhGMWR3SGxrbVEya3hUYVg4WlFSZlF1NHhwUC1uYzJMVHI0NUJR?oc=5
 
-**3. Trump says he will not sign bill that puts tight limits on AI chip exports - BBC**
+**3. AI-generated variety shows are catching on in China - Business Insider**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5
+https://news.google.com/rss/articles/CBMipAFBVV95cUxQTkd2R2IyQWU4dVN3eDFmRThndE9hUmJiZ0NDV0tWRUtvZEZrVEc5b0JhSUtGM3c2YlBSWHQ5c0QxYTJ6bFRRSVN0ZmFXRElXdlk2Y29wRWdVS0Z5anQ0ekZfYlFRNWRqdnJTbmxnU1Z3dElLd2hXRWFlMEQ4aFYtRTA1bkpadnh6NG9lWVE4Ukp6MjJDNmpjdGxpWmJVTkZZbGJVNg?oc=5
 
-**4. Trump will not sign China AI chip bill but will let it become law - Reuters**
+**4. Here are the biggest moments in AI for publishers across 2026 - Digiday**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5
+https://news.google.com/rss/articles/CBMikgFBVV95cUxOVmVNWGhQMkxNUVZZRU8tb2dfbnQxd2xIVVA1c1ZlTWQyeTdGMWFaUmVEd0J6OHd4SU1MY1UzZmRtQWYyYjNtY0ViUzMySjFXME1nNnZEb1dBWVpLMFc4LXlIRTlSRlhpZktIZC0welg1SUx4TUJOX3FTakl4UDh1UlE0ckkxc05aVS1QeXlRVlc0QQ?oc=5
 
-**5. AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush - Bloomberg.com**
+**5. UK watchdog warns consumers against sharing bank logins with AI agents - Al Jazeera**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMirAFBVV95cUxQSWVHVGhNRHZnS0s2b0N4Unk4SVNKVlBPaHY4OHRRSHhqMm15TDhmbGt6aHZDMUdMaVo4ODdRTFVDbTZrWUhaaHhFS1Bla1BLdUVDVWZOM0I5ckhwNzV2aTlJMi1WUjZETkx2VURqTkd1X3B5SFVzYnJ5ZGVFcDRiX1pNZEdpRkpIMlRNdUVtdVgzTWZJV0JxaHczeFJGd0pvWW1hX3BwN0FXcXZR?oc=5
+https://news.google.com/rss/articles/CBMisgFBVV95cUxNZG5keS1LUjFwS1BlZ2VhaFo1RFliaFhoczBOZ1dXaTBiUGFUOUlwdWRsWFYzWS0xWEhGZFhzSFhzNFZOanNMcVdTOVhwV2ZrbjVUUGd0dUVhV2NxeUU0OEpyeFBJbGRRRVk4aVdzMTBwT2lQY3o0TkdhZklvUnFqMFdpYWEtWHc5SUQ0TERMbXBKNEliTC1rd1E2eFpWeEtEWW5kSUt4cFFSN3NWa3Y0bHRB0gG3AUFVX3lxTE9ORGpLQkZPMjlYNGs3eFVjejY0VEM5SzRGUTZMNWkwTFotdDhOcmRUOUZqY3JuTHhJc3FaTlVkaXZYYWhYRDNDeDdUbnJmUWI1bWk5a1lqejJxaXZMT3Q4TG1rSmZZc3dtdlYwUGxuOVBDTGI5cVpXcDE3enlYeHl5UTZzbU13YjVmQUZvOU01ZW9aWWhyOXNGSk50RlFyMjdBYjlsbmwtaEp5WFFPaUJwNUFOak1qMA?oc=5
 
