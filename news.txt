@@ -1,22 +1,22 @@
-🧠 **AI News (30/12/2026)**
+🧠 **AI News (31/12/2026)**
 
-**1. At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant - The New York Times**
+**1. How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5
+https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5
 
-**2. Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces - Fox Business**
+**2. Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute - Reuters**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VTRmw0LWZ5YUZGRkNKbzNiVUhhblU1Z2FZMnNfX1FuMWpkeXgzb3hOYklrellKemxQNWxrZnVFNEJaZmFJcGFnVk5wZGJUYVNvVjVOb2ZWZFdoRVVnZUpVMkpoS3FMTWlNa3BUUlhOYzdnTENSNFJzSnVIZVhaYVJqRmNiS3ZOLVhMWkNiLVhtSHctd0xxLVI4XzBmX1poNlRIMk5mdXZKVm9tZ3BkMtIBtgFBVV95cUxPbGNqdjcwVWxCTHFWN243WWNUWG5hRFBYUUYybHMxZVNuaDdWUlZHWFI5eTRtOUFsXzVYZ01PVkxRTWZkcVJRY3NvYkRRenNhdmUtdVBHbmhldmR4SVcxMURhTV9SUzhsd0lDV0VnalpmTllwYnVXbW4tUWMzbEk4bVMzcnhuUWFhclZvQzNmMW9mdFZxeFFMd2NwNGNZY0Jha0dpcUlHNVVtUzZob2hOT3dUOTBkUQ?oc=5
+https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5
 
-**3. Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong” - The Hollywood Reporter**
+**3. SpaceX Now Makes More From AI Than From Rockets and Starlink Combined - Yahoo Finance**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMivgFBVV95cUxPdlVMUTBvU1REUW94MDhsUFN6dXJGVjh6TkxtbURDWUdHR1FjUU5XX0duSWtZdnp2S1R1U0JXb2pYVmJDVVVUQjJLc09hMk85emZpelFkV3N2bFF0emZnZ2RQbDR1TE50N1VRMWRNaEh2WXVtZnZDT2pHSFZHWGpjSUZZWHhpbDdwV3VSVkZlN2hydVI5LTRUNy1RV2tEcFNmenh5LXlqMl9LZEtYQkIxeFFxLVk4akRSMzZvNVJR?oc=5
+https://news.google.com/rss/articles/CBMikgFBVV95cUxQay1lUlFjbHZXQXRfVmZlOUl3U1hreG5XQi14d3JhcFdmMzc4VmZyNDlPSk5EVWxoSGI5TlFFS3ZPWXFlTVktY29HdldPT2hqZTh4TEx0cTFoY3lJYWpfaUZHQXpSUlRqcTlxUjE0RDRaM0h0TFdHQ19JaVpjcTF3TGF6Yll0cE4tYlZRYWNCR3Zjdw?oc=5
 
-**4. Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI - The Guardian**
+**4. Meta AI chief apologizes after using a slur to describe ‘stupid’ humans - CNN**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5
+https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5
 
-**5. Huawei Touts Sales Record and Massive AI Chip Demand - Bloomberg.com**
+**5. Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur - The Guardian**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWlBV25wNE1YelVxb2VTcXVYQUFZYmlhZ1hTSVZIckxKVlU1MG9QZ1ZBYV9MOXlfQWVsaWc0M3p2cEpIcTJlRkswVlhzZG8xb0tBS2dkaDREdEpES0xSbXRmSy1TVldHUGpqalhjNHFMQS15dVFLR0RuRGhaOUU3eFNjS1pCdUxjNHRTUmpGX3hVeDVtb1lxVDB6dHlYZ0JwcF9sMlVB?oc=5
+https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5
 
