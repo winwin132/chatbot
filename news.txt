@@ -1,22 +1,22 @@
-🧠 **AI News (31/12/2026)**
+🧠 **AI News (01/01/2027)**
 
-**1. How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times**
+**1. At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant - The New York Times**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5
+https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5
 
-**2. Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute - Reuters**
+**2. Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers - The New York Times**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5
+https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5
 
-**3. SpaceX Now Makes More From AI Than From Rockets and Starlink Combined - Yahoo Finance**
+**3. Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks - The Information**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMikgFBVV95cUxQay1lUlFjbHZXQXRfVmZlOUl3U1hreG5XQi14d3JhcFdmMzc4VmZyNDlPSk5EVWxoSGI5TlFFS3ZPWXFlTVktY29HdldPT2hqZTh4TEx0cTFoY3lJYWpfaUZHQXpSUlRqcTlxUjE0RDRaM0h0TFdHQ19JaVpjcTF3TGF6Yll0cE4tYlZRYWNCR3Zjdw?oc=5
+https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmlJazJJYnUzUjJtSXF6b01TZFN5ZGIweDM3NzdmTDNRRUNVdkQ5MW54bUFjRk00ZUNTUDZRZ09QeFl5UGRTNFFtTmVvZnFQVlVmYkR5RXNXU0RIVmNxOUMwZ3hxX1dtNFdIZWc2cEM4eDNTWElUdlVpd0VUZkZFWUhaT0JMMkpvV0RIUGFTMXd3WUlMQzRDZ1liVTU3bnZTR0E?oc=5
 
-**4. Meta AI chief apologizes after using a slur to describe ‘stupid’ humans - CNN**
+**4. Workers Aren’t Ready for What’s About to Happen to Their Jobs - The Atlantic**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMihgFBVV95cUxNSHQtME5sY1o2T1VtcjRxeXV4cTRyMzItTHlOa3lldFBwcjI5V1NUNWNqWW5FY2tZMGsxSnRtdE1kajlFdjVhdEpzSGdsaWpJcHBVRmhDWXR6dHlhMzVGNUZhWUdJaXdXOXJ5TGZvODJGOG9ub0xlSEJwQnV5M3lUYzg0djdQdw?oc=5
+https://news.google.com/rss/articles/CBMid0FVX3lxTE9MRFRZTVNqNEtSVm1NeWN4dWstaVpMODFabXM3THEtcVdSdGFOMV9BdWNENDlCOEUyTnI1UUtZeUM3YnhPbkFDZUhyN0R2Z19CVmFPM2h3NG5Jb2dScjBWekVtX1I5Q0Zpbm1DemdGODh2Y09ab2V3?oc=5
 
-**5. Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur - The Guardian**
+**5. Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend” - The Hollywood Reporter**
 (สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5
+https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0s4Q2Y3dkNyb0dSTjJBTVdlYWc4bTA5cEctNmprT0xIa1Y0T2dEVEdPQVJfa3dod09lR0Vpa1kyWDBZOUJuNE9jcXFVZ21rNmFyeDJmaFdQQTF0MW9ROXgwQkhyQ0xZQ1E4eDB5UW5LRkhkYTVCNHZmRy1zZUhxTnh2R29MM3lZZU1PYTItUTctRE5IZ3AxZ3NkOWxNZzI3U0szMzd6ZDlkbTJmQVJKNVVqZWtwUQ?oc=5
 
