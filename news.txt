@@ -1,22 +1,2 @@
-🧠 **AI News (01/01/2027)**
-
-**1. At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant - The New York Times**
-(สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5
-
-**2. Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers - The New York Times**
-(สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5
-
-**3. Exclusive: Meta AI Chief Apologizes to Employees Over Leaked Remarks - The Information**
-(สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmlJazJJYnUzUjJtSXF6b01TZFN5ZGIweDM3NzdmTDNRRUNVdkQ5MW54bUFjRk00ZUNTUDZRZ09QeFl5UGRTNFFtTmVvZnFQVlVmYkR5RXNXU0RIVmNxOUMwZ3hxX1dtNFdIZWc2cEM4eDNTWElUdlVpd0VUZkZFWUhaT0JMMkpvV0RIUGFTMXd3WUlMQzRDZ1liVTU3bnZTR0E?oc=5
-
-**4. Workers Aren’t Ready for What’s About to Happen to Their Jobs - The Atlantic**
-(สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMid0FVX3lxTE9MRFRZTVNqNEtSVm1NeWN4dWstaVpMODFabXM3THEtcVdSdGFOMV9BdWNENDlCOEUyTnI1UUtZeUM3YnhPbkFDZUhyN0R2Z19CVmFPM2h3NG5Jb2dScjBWekVtX1I5Q0Zpbm1DemdGODh2Y09ab2V3?oc=5
-
-**5. Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend” - The Hollywood Reporter**
-(สรุปไม่ได้: Error code: 429 - You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.)
-https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0s4Q2Y3dkNyb0dSTjJBTVdlYWc4bTA5cEctNmprT0xIa1Y0T2dEVEdPQVJfa3dod09lR0Vpa1kyWDBZOUJuNE9jcXFVZ21rNmFyeDJmaFdQQTF0MW9ROXgwQkhyQ0xZQ1E4eDB5UW5LRkhkYTVCNHZmRy1zZUhxTnh2R29MM3lZZU1PYTItUTctRE5IZ3AxZ3NkOWxNZzI3U0szMzd6ZDlkbTJmQVJKNVVqZWtwUQ?oc=5
+🧠 **AI News (02/01/2027)**
 
